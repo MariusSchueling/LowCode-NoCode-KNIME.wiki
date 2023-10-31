@@ -1,1 +1,0 @@
-[Anlaufstelle für CheatSheets](https://www.knime.com/cheat-sheets)
