@@ -1,4 +1,4 @@
-Arbeit mit *.pdf-Dateien
-> taggen Metadaten
-übertragen relevanten Daten : SQK-PB, Excek-Datei
-> intellgentes Taggen
+# Ziel: Arbeit mit *.pdf-Dateien
+**> Taggen von Metadaten**
+**> Übertragen relevanter Daten : SQK-PB, Excel-Datei**
+**> Intelligentes taggen**
