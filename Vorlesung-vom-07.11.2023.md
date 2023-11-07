@@ -6,4 +6,4 @@
 
 
 ## Umsetzung
-* Benötigtes Element: [PDF Parser -KNIME](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.source.parser.pdf.PDFDocumentParserNodeFactory) aus der Erweiterung: [KNIME Textprocessing](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest)
+* Benötigtes Element: [https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.source.parser.pdf.PDFDocumentParserNodeFactory](PDF Parser) aus der Erweiterung: [KNIME Textprocessing](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest)
