@@ -7,3 +7,4 @@
 
 ## Umsetzung
 * Benötigtes Element: [PDF Parser](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.source.parser.pdf.PDFDocumentParserNodeFactory) aus der Erweiterung: [KNIME Textprocessing](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest)
+* [PDF-Generierung](https://rechnungen-muster.de/rechnung-schreiben#rechnung-schreiben)
