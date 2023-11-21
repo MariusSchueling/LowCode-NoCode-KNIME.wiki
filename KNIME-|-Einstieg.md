@@ -3,9 +3,3 @@
 
 # [CheatSheets](https://www.knime.com/cheat-sheets)
 ...
-
-# Berichtgenerierung
-...
-
-# Data Preprocessing
-...
