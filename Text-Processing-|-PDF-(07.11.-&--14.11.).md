@@ -32,10 +32,10 @@
 ...
 
 # Umsetzung
+* Datenquelle erstellen: [PDF-Rechnung-Generierung](https://rechnungen-muster.de/rechnung-schreiben#rechnung-schreiben)
 ## Automatisierte Daten-Extraktion aus mehreren PDFs
 * 1. Variante mit [PDF Parser - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.source.parser.pdf.PDFDocumentParserNodeFactory) aus der Erweiterung: [KNIME Textprocessing](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest) // Extraktion aus einem einzelnen PDF
 * 2. Variante mit [Tika Parser - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.source.parser.tika.TikaParserNodeFactory) // Extraktion aus mehreren PDFs mittels Chunk Loop
-* [PDF-Rechnung-Generierung](https://rechnungen-muster.de/rechnung-schreiben#rechnung-schreiben)
 * [Workflow-Vorlage für PDF-Daten-Extraktion (02_Regex_with_PDFs_Exercise)](https://hub.knime.com/knime/spaces/Education/Courses/L4-DV%20Low%20Code%20Data%20Extraction%20and%20Visualization/Session_3/01_Exercises/03.2_Regex_with_PDFs_Exercise~EeOfxdbEFjAXC4zn/current-state)
 ### Konkrete Anwendung der Workflow-Vorlage:
 * Oben: 1. Variante mit PDF Parser
