@@ -1,6 +1,5 @@
 # Ziel: Verarbeitung von *.pdf-Dateien
-* Textinput einlesen
-> Preprocessiong (z.B. Stoppwörter elimieren)
+* Textinput einlesen: Preprocessiong (z.B. Stoppwörter elimieren)
 
 * Intelligentes Taggen von Metadaten
 * Übertragen relevanter Daten: SQK-PB, Excel-Datei
@@ -16,8 +15,7 @@
 * Zuordnung Terme und Tag: z.B. Term: Stromverbrauch (Eigenname), Tag: NN (Nomen)
 
 ## 3. Transformation
-* Überführung der Tabellenstruktur in "Bag of Words": [Bag Of Words Creator - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.transformation.bow.BagOfWordsNodeFactory2)
-> Vorraussetzung für Preprocessing
+* Überführung der Tabellenstruktur in "Bag of Words": [Bag Of Words Creator - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.transformation.bow.BagOfWordsNodeFactory2): Vorraussetzung für Preprocessing
 
 ## 4. Preprocessing
 * Vorverarbeitung (z.B. Filtern)
