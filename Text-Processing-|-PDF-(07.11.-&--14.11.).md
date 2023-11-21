@@ -47,8 +47,7 @@
 
 ## PDF-Daten-Extraktion von einzelnen Metadaten
 ## Nutzungen von Tagging/ Therme
-## Screenshot: Umsetzung in KNIME - Work in Progress
-
+### Screenshot: Umsetzung in KNIME - Work in Progress
 ![Screenshot: Umsetzung in KNIME](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/23332207-4adf-4e71-b20d-e95e69e650fe)
 
 
