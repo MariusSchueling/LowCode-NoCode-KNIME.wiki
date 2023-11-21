@@ -16,14 +16,12 @@
 * Zuordnung Terme und Tag: z.B. Term: Stromverbrauch (Eigenname), Tag: NN (Nomen)
 
 ## 3. Transformation
-* Überführung der Tabellenstruktur in "Bag of Words": 
->> [Bag Of Words Creator - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.transformation.bow.BagOfWordsNodeFactory2)
+* Überführung der Tabellenstruktur in "Bag of Words": [Bag Of Words Creator - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.transformation.bow.BagOfWordsNodeFactory2)
 > Vorraussetzung für Preprocessing
 
 ## 4. Preprocessing
 * Vorverarbeitung (z.B. Filtern)
-* Reduktion des Termsets
->> Filtern nach Wortart: 1. Verwendung vom [POS Tagger - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.tagging.pos.PosTaggerNodeFactory2) 2. Verwendung vom [Tag Filter - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.preprocessing.tagfilter2.TagFilterNodeFactory2)
+* Reduktion des Termsets: Filtern nach Wortart: 1. Verwendung vom [POS Tagger - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.tagging.pos.PosTaggerNodeFactory2) 2. Verwendung vom [Tag Filter - Node](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.preprocessing.tagfilter2.TagFilterNodeFactory2)
 
 ## 5. Relevance
 ...
