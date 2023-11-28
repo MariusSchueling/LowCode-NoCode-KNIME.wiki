@@ -41,7 +41,7 @@
 ![Screenshot: konkrete Anwendung der Workflow-Vorlage](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/ae965478-1c13-4ddd-ab27-db454d1f1b6c)
 ## Automatisierte Daten-Extraktion aus einer CSV-Datei
 
-## 21.11.
+## 21.11.23
 Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sprachmodellen trainiert und funktionieren daher nicht akkurat mit Dokumenten in deutscher Sprache.
 
 ### Screenshot: Umsetzung in KNIME
