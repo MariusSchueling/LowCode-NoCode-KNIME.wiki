@@ -56,7 +56,11 @@ Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sp
 ## 28.11.23:
 * Optimierung, die aus der Erkenntnis vom 21.11.23 resultiert: Import vom [KNIME Textprocessing German Language Pack](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing.language.german/latest). Dieses Modul enthält Modelle zur Verarbeitung natürlicher Sprache **für Deutsch**. Damit kann der Text akkurater verarbeitet werden aufgrund der Optimierung der Texterkennung für deutsche Texte.
 
-* Integration des [Term Neighborhood Extractor](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.transformation.termneighborhoodextractor.TermNeighborhoodExtractorNodeFactory), um den Kontext von Termen zu erfassen und bspw. den ausstehenden Zahlbetrag aus einer Rechnung zu extrahieren. (Siehe Screenshot)
+* Integration vom [Table Creator](https://hub.knime.com/knime/extensions/org.knime.features.base/latest/org.knime.base.node.io.tablecreator.TableCreator2NodeFactory) um ein Wörterbuch zu realisieren. Mittels RegEx oder der einfachen Angabe von konkreten Wörtern kann nachher eine Filterung nach diesen stattfinden.
+
+* Integration vom [Wildcard Tagger](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.tagging.dict.wildcard.WildcardTaggerNodeFactory2). Dieser Node markiert Begriffe, die mit den in einer Zeichenfolgenspalte angegebenen Platzhalter- oder regulären Ausdrücken (RegEx) übereinstimmen, und weist einen angegebenen Tag-Wert und -Typ zu. 
+
+* Integration des [Term Neighborhood Extractor](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.transformation.termneighborhoodextractor.TermNeighborhoodExtractorNodeFactory), um den Kontext von Termen zu erfassen, indem man die Nachbarn von dem Term rechts und links erfasst und so bspw. den ausstehenden Zahlbetrag aus einer Rechnung zu extrahieren. (Siehe Screenshot)
 
 ### Screenshot: Umsetzung in KNIME - Work in Progress
 ![Screenshot: Umsetzung in KNIME - Work in Progress](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/b467f7c4-5759-4492-8e89-8ed0c8bbb780)
