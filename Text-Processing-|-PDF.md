@@ -54,7 +54,7 @@ Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sp
 ![Screenshot: Umsetzung in KNIME](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/23332207-4adf-4e71-b20d-e95e69e650fe)
 
 ## 28.11.23:
-Optimierung, die aus der Erkenntnis vom 21.11.23 resultiert: Import vom [KNIME Textprocessing German Language Pack](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing.language.german/latest). Dieses Modul enthält Modelle zur Verarbeitung natürlicher Sprache **für Deutsch**. Damit kann der Text akkuraterer verarbeitet werden aufgrund der Optimierung für deutsche Texte.
+Optimierung, die aus der Erkenntnis vom 21.11.23 resultiert: Import vom [KNIME Textprocessing German Language Pack](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing.language.german/latest). Dieses Modul enthält Modelle zur Verarbeitung natürlicher Sprache **für Deutsch**. Damit kann der Text akkurater verarbeitet werden aufgrund der Optimierung der Texterkennung für deutsche Texte.
 
 ![Screenshot 2023-11-28 144719](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/b467f7c4-5759-4492-8e89-8ed0c8bbb780)
 
