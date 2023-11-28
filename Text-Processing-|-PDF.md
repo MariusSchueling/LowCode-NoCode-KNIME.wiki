@@ -58,7 +58,7 @@ Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sp
 
 * Integration des [Term Neighborhood Extractor](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.transformation.termneighborhoodextractor.TermNeighborhoodExtractorNodeFactory), um den Kontext von Termen zu erfassen und bspw. den ausstehenden Zahlbetrag aus einer Rechnung zu extrahieren. (Siehe Screenshot)
 
-![Screenshot 2023-11-28 144719](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/b467f7c4-5759-4492-8e89-8ed0c8bbb780)
+![Screenshot: Umsetzung in KNIME - Work in Progress](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/b467f7c4-5759-4492-8e89-8ed0c8bbb780)
 
 
 
