@@ -40,6 +40,10 @@
 * Unten: 2. Variante mit Tika Parser
 ![Screenshot: konkrete Anwendung der Workflow-Vorlage](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/ae965478-1c13-4ddd-ab27-db454d1f1b6c)
 ## Automatisierte Daten-Extraktion aus einer CSV-Datei
+
+## 21.11.
+Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sprachmodellen trainiert und funktionieren daher nicht akkurat mit Dokumenten in deutscher Sprache.
+
 ### Screenshot: Umsetzung in KNIME
 ![Screenshot: Umsetzung in KNIME](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/5b14329d-fda5-48c2-aa0b-60a7b06d7e8b)
 
@@ -48,9 +52,6 @@
 * RegEx-Filterung
 ### Screenshot: Umsetzung in KNIME - Work in Progress
 ![Screenshot: Umsetzung in KNIME](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/23332207-4adf-4e71-b20d-e95e69e650fe)
-
-## 21.11.23:
-Verwendete Parser Nodes wurden nur mit englischen Sprachmodellen trainiert und funktionieren daher nicht perfekt mit Dokumenten in deutscher Sprache
 
 ## 28.11.23:
 Optimierung, die aus der Erkenntnis vom 21.11.23 resultiert: Import vom [KNIME Textprocessing German Language Pack](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing.language.german/latest). Dieses Modul enthält Modelle zur Verarbeitung natürlicher Sprache **für Deutsch**. Damit kann der Text akkuraterer verarbeitet werden aufgrund der Optimierung für deutsche Texte.
