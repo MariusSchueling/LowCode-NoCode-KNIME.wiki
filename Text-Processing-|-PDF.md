@@ -67,7 +67,7 @@ Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sp
 
 ## 05.12.23:
 * Workflow auf der Basis von OCR für bildbasierte PDFs erstellt.
-* Umsetzung mithilfe vom [Tika Parser],(https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.source.parser.tika.TikaParserNodeFactory), [Image Reader (Table)](https://hub.knime.com/knime/spaces/Examples/99_Community/01_Image_Processing/01_Tutorials/01_Node_Tutorials/01_Image_Reader/02_Image_Reader_Table~1WYhEwinaz9Wyqqs/current-state), [Tess4J](https://hub.knime.com/bioml-konstanz/extensions/org.knime.knip.tess4j.feature/latest/org.knime.knip.tess4j.base.node.Tess4JNodeFactory), [Image Normalizer](https://hub.knime.com/bioml-konstanz/extensions/org.knime.knip.feature/latest/org.knime.knip.base.nodes.proc.ImgNormalizerNodeFactory)
+* Umsetzung mithilfe vom [Tika Parser](https://hub.knime.com/knime/extensions/org.knime.features.ext.textprocessing/latest/org.knime.ext.textprocessing.nodes.source.parser.tika.TikaParserNodeFactory) , [Image Reader (Table)](https://hub.knime.com/knime/spaces/Examples/99_Community/01_Image_Processing/01_Tutorials/01_Node_Tutorials/01_Image_Reader/02_Image_Reader_Table~1WYhEwinaz9Wyqqs/current-state), [Tess4J](https://hub.knime.com/bioml-konstanz/extensions/org.knime.knip.tess4j.feature/latest/org.knime.knip.tess4j.base.node.Tess4JNodeFactory), [Image Normalizer](https://hub.knime.com/bioml-konstanz/extensions/org.knime.knip.feature/latest/org.knime.knip.base.nodes.proc.ImgNormalizerNodeFactory)
 
 ### Screenshot: Umsetzung in KNIME
 ![Screenshot 2023-12-11 175932](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/07792b4b-c4d4-4c2d-851f-221971ea067c)
