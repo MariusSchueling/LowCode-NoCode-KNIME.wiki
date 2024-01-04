@@ -73,4 +73,13 @@ Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sp
 ![Screenshot 2023-12-11 175932](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/07792b4b-c4d4-4c2d-851f-221971ea067c)
 
 
+## 03.01.24:
+* Sparleck bekommt die Stromrechnungen neuerdings per PDF-Datei vom Lieferanten direkt und scannt sie nicht mehr ein.
+Hintergrund war, dass es in "KNIME" Probleme mit den gescannten (bildbasierten) PDF-Dateien gab. Mit den angehängten textbasierten PDFs sollte die Kompatibilität deutlich besser sein. Daher werde ich nun mit den neuen PDF-Datei einen Workflow erstellen:
+
+### Screenshot: Umsetzung in KNIME
+![image](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/bec068ef-6679-47a6-988b-6beb9ab97569)
+
+
+
 
