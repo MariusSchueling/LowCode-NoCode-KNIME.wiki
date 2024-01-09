@@ -76,6 +76,7 @@ Festgestelltes Problem: Die verwendete Parser Nodes wurden nur mit englischen Sp
 ## 03.01.24:
 * Sparleck bekommt die Stromrechnungen neuerdings per PDF-Datei vom Lieferanten direkt und scannt sie nicht mehr ein.
 Hintergrund war, dass es in "KNIME" Probleme mit den gescannten (bildbasierten) PDF-Dateien gab. Mit den angehängten textbasierten PDFs sollte die Kompatibilität deutlich besser sein. Daher werde ich nun mit den neuen PDF-Datei einen Workflow erstellen:
+* RegEx: Erstellung & Testen von RegEx-Filtern unter https://regex101.com/
 
 ### Screenshot: Umsetzung in KNIME
 ![image](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/bec068ef-6679-47a6-988b-6beb9ab97569)
