@@ -1,4 +1,4 @@
-Welcome to the LowCode-NoCode-KNIME wiki!
+**Deadline: Abgabe der Ausarbeitung und Abschlusspräsentation sowie Feinschliff des Wikis bis zum 23.01.24**
 
 
 # Quicklinks
