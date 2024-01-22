@@ -81,6 +81,14 @@ Hintergrund war, dass es in "KNIME" Probleme mit den gescannten (bildbasierten) 
 ### Screenshot: Umsetzung in KNIME
 ![image](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/bec068ef-6679-47a6-988b-6beb9ab97569)
 
+## Finale Version
+![Screenshot 2024-01-22 152846](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/6a498c30-82dd-466c-8885-b4d5343179e6)
+![Screenshot 2024-01-22 152528](https://github.com/MariusSchuelin
+![Screenshot 2024-01-22 111647](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/fa28234b-9f30-4a90-a90d-dad82b9acf81)
+g/LowCode-NoCode-KNIME/assets/103413201/927ea3f0-293a-4d39-973d-f315ce409c1f)
+![Screenshot 2024-01-22 111525](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/c623a00a-150c-4738-873d-12fbb7f3687c)
+![Screenshot 2024-01-22 111929](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/8ef6acf3-4beb-4b3c-b9fb-93c3e845e95e)
+![Screenshot 2024-01-22 150748](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/456b0995-eaef-4e7e-a3f9-7c97a579f6ae)
+![Screenshot 2024-01-22 152014](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/6d7423ca-58c4-4099-9a89-ff2a14b79015)
 
-
-
+**Für eine detaillierte Erklärung der einzelnen Konten sei an dieser Stelle an meiner Ausarbeitung verwiesen.**
