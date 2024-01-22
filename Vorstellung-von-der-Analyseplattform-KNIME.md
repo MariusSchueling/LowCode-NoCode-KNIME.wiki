@@ -1228,54 +1228,6 @@ Grundversion der Plattform („Personal plan“) ist jedoch kostenlos verfügbar
 kann zeitlich sowie in der Anzahl der Workflows, Knoten, Komponenten und
 Erweiterungen unbegrenzt genutzt werden. <o:p></o:p></p>
 
-<p class=MsoNormal style='page-break-after:avoid'><span style='mso-no-proof:
-yes'><!--[if gte vml 1]><v:shapetype id="_x0000_t75" coordsize="21600,21600"
- o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe" filled="f"
- stroked="f">
- <v:stroke joinstyle="miter"/>
- <v:formulas>
-  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
-  <v:f eqn="sum @0 1 0"/>
-  <v:f eqn="sum 0 0 @1"/>
-  <v:f eqn="prod @2 1 2"/>
-  <v:f eqn="prod @3 21600 pixelWidth"/>
-  <v:f eqn="prod @3 21600 pixelHeight"/>
-  <v:f eqn="sum @0 0 1"/>
-  <v:f eqn="prod @6 1 2"/>
-  <v:f eqn="prod @7 21600 pixelWidth"/>
-  <v:f eqn="sum @8 21600 0"/>
-  <v:f eqn="prod @7 21600 pixelHeight"/>
-  <v:f eqn="sum @10 21600 0"/>
- </v:formulas>
- <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
- <o:lock v:ext="edit" aspectratio="t"/>
-</v:shapetype><v:shape id="Picture_x0020_146475848" o:spid="_x0000_i1029"
- type="#_x0000_t75" alt="Ein Bild, das Text, Screenshot, Schrift, Zahl enthält.&#10;&#10;Automatisch generierte Beschreibung"
- style='width:453pt;height:248.25pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/mariu/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png"
-  o:title="Ein Bild, das Text, Screenshot, Schrift, Zahl enthält"/>
-</v:shape><![endif]--><![if !vml]><img width=604 height=331
-src="file:///C:/Users/mariu/AppData/Local/Temp/msohtmlclip1/01/clip_image002.png"
-alt="Ein Bild, das Text, Screenshot, Schrift, Zahl enthält.&#10;&#10;Automatisch generierte Beschreibung"
-v:shapes="Picture_x0020_146475848"><![endif]></span><o:p></o:p></p>
-
-<p class=MsoCaption><a name="_Toc156861462">Abbildung </a><!--[if supportFields]><span
-style='mso-bookmark:_Toc156861462'></span><span style='mso-element:field-begin'></span><span
-style='mso-bookmark:_Toc156861462'>SEQ Abbildung \* ARABIC<span
-style='mso-element:field-separator'></span></span><![endif]--><span
-style='mso-bookmark:_Toc156861462'><span style='mso-no-proof:yes'>2</span></span><!--[if supportFields]><span
-style='mso-bookmark:_Toc156861462'></span><span style='mso-element:field-end'></span><![endif]--><span
-style='mso-bookmark:_Toc156861462'>: Offizielle Preisübersicht der KNIME AG für
-die Analyse Plattform „KNIME“ </span><!--[if supportFields]><span
-style='mso-bookmark:_Toc156861462'></span><span style='mso-element:field-begin'></span><span
-style='mso-bookmark:_Toc156861462'><span style='mso-spacerun:yes'> </span>REF
-_Ref156810154 \r \h<span style='mso-spacerun:yes'>  </span>\* MERGEFORMAT <span
-style='mso-element:field-separator'></span></span><![endif]--><span
-style='mso-bookmark:_Toc156861462'></span><span style='mso-bookmark:_Toc156861462'><span
-lang=AR-SA style='font-family:"Arial",sans-serif;mso-ascii-font-family:Bierstadt;
-mso-hansi-font-family:Bierstadt;mso-bidi-theme-font:minor-bidi'>‎</span><sup>3</sup></span><!--[if gte mso 9]><xml>
- <w:data>08D0C9EA79F9BACE118C8200AA004BA90B02000000080000000E0000005F005200650066003100350036003800310030003100350034000000</w:data>
-</xml><![endif]--><!--[if supportFields]><span style='mso-element:field-end'></span><![endif]--><o:p></o:p></p>
 
 <h5>Erweiterter Funktionsumfang vom „Team plan“<o:p></o:p></h5>
 
