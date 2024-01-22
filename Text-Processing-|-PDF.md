@@ -87,6 +87,7 @@ Hintergrund war, dass es in "KNIME" Probleme mit den gescannten (bildbasierten) 
 ![Screenshot 2024-01-22 111525](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/c623a00a-150c-4738-873d-12fbb7f3687c)
 ![Screenshot 2024-01-22 110506](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/d0d62d63-dbb3-4f05-9268-379fc1ef7029)
 ![Screenshot 2024-01-22 111929](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/8ef6acf3-4beb-4b3c-b9fb-93c3e845e95e)
+![Screenshot 2024-01-22 110947](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/bc8c1c1c-1e69-4495-8cce-f19d3d9c6354)
 ![Screenshot 2024-01-22 150748](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/456b0995-eaef-4e7e-a3f9-7c97a579f6ae)
 ![Screenshot 2024-01-22 152014](https://github.com/MariusSchueling/LowCode-NoCode-KNIME/assets/103413201/6d7423ca-58c4-4099-9a89-ff2a14b79015)
 
